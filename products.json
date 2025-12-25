@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "Double Chicken burger",
+        "price": "₹199.1",
+        "image": "images/burger.png"
+    },
+    
+    {
+        "id": 2,
+        "name": "Chicken Roll",
+        "price": "₹249.4",
+        "image": "images/chicken-roll.png"
+    },
+    {
+        "id": 3,
+        "name": "Lasagna",
+        "price": "₹450.8",
+        "image": "images/lasagna.png"
+    },
+    {
+        "id": 4,
+        "name": "Pizza",
+        "price": "₹399.5",
+        "image": "images/pizza.png"
+    },
+    {
+        "id": 5,
+        "name": "Sandwich",
+        "price": "₹149.7",
+        "image": "images/sandwich.png"
+    },
+    {
+        "id": 6,
+        "name": "Spaghetti",
+        "price": "₹249.9",
+        "image": "images/burger.png"
+    },
+    {
+        "id": 7,
+        "name": "Spring Roll",
+        "price": "₹199.2",
+        "image": "images/spring-roll.png"
+    },
+    {
+        "id": 8,
+        "name": "Fried Chicken",
+        "price": "₹499.2",
+        "image": "images/fried-chicken.png"
+    }
+
+]
